@@ -31,7 +31,7 @@ Documentation/
     └── Module_Flowchart_Admin_Governance.mmd
 ```
 
-## Documentation Contents
+## Documentation Contentss
 
 - [`Documentation/Information/`](Documentation/Information/) — Core documents covering project details, technology stack, problem statement, proposed solution, project scope/modules, and a high-level system overview diagram.
 - [`Documentation/Diagram/`](Documentation/Diagram/) — System design diagrams covering architecture, use cases, data flow (Level 0 and Level 1), database schema (ER), activity flow, and payment sequence.
